@@ -8,7 +8,13 @@ This project is a collaboration between Birmingham University and FizzPop Makers
 
 ## What's it for?
 
-This hackathon aims to raise awareness of air pollution in and around Birmingham in a creative way. We will provide a way of monitoring particulates in the air around you, and plenty of help with setting this up. This is inspired by [Robin Price's](https://stuffwhatidid.com/air-of-the-anthropocene) art pieces on pollution using a particulate sensor like the one we'll give you. Then, we encourage you to experiment with your setup and we will all brainstorm ideas we can try out!
+This hackathon aims to raise awareness of air pollution in and around Birmingham in a creative way. We will provide a way of monitoring particulates in the air around you, and plenty of help with setting this up. This is inspired by [Robin Price's](https://stuffwhatidid.com/air-of-the-anthropocene) art pieces on pollution using a particulate sensor just like the one we'll give you. Then, we encourage you to experiment with your setup and we will all brainstorm ideas we can try out!
+
+Here is a picture from the [BOM Article] on Robin's art. The picture is a long-exposure of a string of LEDs which light up more if there is more pollution, thus showing a visible example of the pollution of an area, something which is usually invisible to us.
+
+![image](https://github.com/fzzpop/brum-air-hack/assets/13833017/69ee28e3-dbc3-4b26-8871-e6554f01158e)
+
+[BOM Article]: https://bom.org.uk/2020/07/02/air-quality-art-tech-intervention/
 
 ## What will you get?
 
