@@ -4,10 +4,18 @@ No! Everybody is welcome, no matter their experience with this type of thing. Al
 
 # What will I be given?
 
+Have a look in [[Home]] or [[Getting Started]] for the component list.
+
 # How can I find help?
+
+Help will be available both on the [Discord] and at [in-person events](#when-are-the-in-person-events).
 
 # When are the in-person events?
 
+Every Wednesday evening at [[FizzPop|FizzPop Makerspace]]. We will also run weekend sessions. These can be found on the [Discord]
+
 # When does the project run?
+
+July - September
 
 [Discord]: https://github.com/fzzpop/brum-air-hack/wiki/Links#project-links
