@@ -13,16 +13,12 @@ Additionally, monthly on Thursdays we hold "Bit Sessions", a short talk night. F
 [members]: https://fizzpop.org.uk/how-to-become-a-member/
 [Meetup]: https://www.meetup.com/fizzpop-birminghams-makerspace/
 
-Every Wednesday the space is open for anyone
+For more information on FizzPOP, see the website:
+
+- <https://fizzpop.org.uk/>
 
 # What *is* a makerspace?
 
 Read FizzPop's FAQ:
 
 - <https://fizzpop.org.uk/about/what-is-fizzpop/>
-
-# FizzPOP
-
-For more information on FizzPOP, see the website:
-
-- <https://fizzpop.org.uk/>
