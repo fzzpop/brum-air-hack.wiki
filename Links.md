@@ -11,6 +11,8 @@
 
 ## Project links
 
+- Discord: https://discord.gg/NWYkYmEmFv
+
 ### MicroPython
 
 - PMS5003 library: <https://github.com/pimoroni/pms5003-micropython/>
