@@ -16,6 +16,6 @@ Every Wednesday evening at [[FizzPop|FizzPop Makerspace]]. We will also run week
 
 # When does the project run?
 
-July - September
+It will start in July 2023, and run until September 2023. Exact dates are yet to be decided. Keep up to date on the [Discord]
 
 [Discord]: https://github.com/fzzpop/brum-air-hack/wiki/Links#project-links
