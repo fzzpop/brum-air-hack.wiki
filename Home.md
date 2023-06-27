@@ -4,7 +4,7 @@ Do you have an interest in air pollution? making things? electronics? art? data?
 
 Join us for a two-month long environmental hackathon where we try and explore all of these themes with a pollution monitor that you can build yourself. We will give you some electronics, some help, and the freedom to go in any direction you can imagine.
 
-This project is a collaboration between Birmingham University and FizzPop Makerspace in Birmingham.
+This project is a collaboration between Birmingham University and [[FizzPop Makerspace]] in Birmingham.
 
 ## What's it for?
 
@@ -24,22 +24,22 @@ Here is a picture from the [BOM Article] on Robin's art. The picture is a long-e
 
 ## Phase 1 - build the thing!
 
-FizzPop will provide videos and starting guides to help build the initial setup. Following instructions from FizzPop's channels, you will need to:
+Check out [[Getting Started]] to see how to build the initial project. Briefly, it will involve:
 
-- solder some of your electronical bits together
-- find a USB cable to connect to the Pi Pico
-- upload the basic code provided by FizzPop to the Pi Pico
-- find or make a case for the setup if you're putting it outside
+- soldering some of your electronical bits together
+- finding a USB cable to connect to the Pi Pico
+- uploadinog the basic code provided by FizzPop to the Pi Pico
+- finding or making a case for the setup if you're putting it outside
 
-For all of this you can get help anytime on the Discord, or in person at FizzPop on Wednesday evenings or weekends.
+For all of this you can get help anytime on the [Discord], or in person at [[FizzPop|FizzPop Makerspace]] on [Wednesday evenings or weekends][Events].
 
 ## Phase 1.5 - hack!
 
 This phase is all about playing around with the setup (hacking!), whether it's tinkering with the electronics, changing the code, or looking at the data being collected by everyone. Whatever you find interesting!
 
-There will be lots of opportunity to talk about your ideas, discuss how you would do what you want, and get help, via the Discord, and social nights at FizzPop, on Wednesday and weekends.
+There will be lots of opportunity to talk about your ideas, discuss how you would do what you want, and get help, via the [Discord], and social nights at [[FizzPop|FizzPop Makerspace]], on Wednesday and weekends.
 
-FizzPop also has a bunch of different sensors you can try out, and a bunch of knowledge to bounce ideas off and point you in the right direction if you have an idea.
+[[FizzPop|FizzPop Makerspace]] also has a bunch of different sensors you can try out, and a bunch of knowledge to bounce ideas off and point you in the right direction if you have an idea.
 
 Through this, it's your freedom to come up with ideas of what to do with the kit. Some random examples for inspiration:
 
@@ -56,8 +56,11 @@ With everyone's ideas, we will put together a list of "orders" which we will use
 
 These will be prioritised price-ascending, so the cheaper your idea, the more likely you'll end up with the components you want.
 
-Then, you'll get some time to develop your idea, and try to make it! Again, FizzPop and the community are around to help with ideas and plans via Discord or in-person at the FizzPop space.
+Then, you'll get some time to develop your idea, and try to make it! Again, [[FizzPop|FizzPop Makerspace]] and the community are around to help with ideas and plans via Discord or in-person at the [[FizzPop|FizzPop Makerspace]] space.
 
 ## Closing ceremony
 
 We will have a closing ceremony with awards for categories such as "prettiest project", "most social media clout", "best technical innovation", etc..
+
+[Discord]: https://github.com/fzzpop/brum-air-hack/wiki/Links#project-links
+[Events]: https://github.com/fzzpop/brum-air-hack/wiki/FAQ#when-are-the-in-person-events
