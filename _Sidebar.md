@@ -9,4 +9,5 @@
 - [[Next Steps]]
 
 # Further resources
+- [[Raspberry Pi Pico information]]
 - [[Inspiration (other similar projects)]]
