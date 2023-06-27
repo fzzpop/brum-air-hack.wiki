@@ -2,6 +2,7 @@
 - [[Home]]
 - [[FizzPop Makerspace]]
 - [[FAQ]]
+- [[Links]] 🔗
 
 # The Project
 - [[Getting Started]]
