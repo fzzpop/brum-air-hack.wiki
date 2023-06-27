@@ -1,0 +1,1 @@
+(how to set up the simple project - an active particular sensor)
