@@ -5,6 +5,7 @@
 
 # The Project
 - [[Getting Started]]
+- [[The Data]]
 - [[Next Steps]]
 
 # Further resources
