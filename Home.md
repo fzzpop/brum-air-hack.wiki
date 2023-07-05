@@ -20,7 +20,6 @@ Here is a picture from the [BOM Article] on Robin's art. The picture is a long-e
 
 - Raspberry Pi Pico W
 - SDS011 Air Quality Sensor
-- Connecting wires 'n' bits
 
 ## Phase 1 - build the thing!
 
