@@ -6,6 +6,8 @@ Join us for a two-month long environmental hackathon where we try and explore al
 
 This project is a collaboration between Birmingham University and [[FizzPop Makerspace]] in Birmingham.
 
+Join the Discord to get involved on: <https://github.com/fzzpop/brum-air-hack/wiki/Links#project-links>
+
 ## What's it for?
 
 This hackathon aims to raise awareness of air pollution in and around Birmingham in a creative way. We will provide a way of monitoring particulates in the air around you, and plenty of help with setting this up. This is inspired by [Robin Price's](https://stuffwhatidid.com/air-of-the-anthropocene) art pieces on pollution using a particulate sensor just like the one we'll give you. Then, we encourage you to experiment with your setup and we will all brainstorm ideas we can try out!
