@@ -19,6 +19,11 @@
 - Code: <https://github.com/fzzpop/brum-air-hack/blob/main/main.py>
 - Repository: <https://github.com/fzzpop/brum-air-hack>
 
+#### Bluetooth usage
+
+- required micropython version: <https://www.raspberrypi.com/documentation/microcontrollers/micropython.html#drag-and-drop-micropython>
+- help guide: <https://electrocredible.com/raspberry-pi-pico-w-bluetooth-ble-micropython/#Steps_To_Read_Pushbutton_Status_Using_Bluetooth_On_Raspberry_Pi_Pico_W>
+
 ### Pollution data websites
 
 - <https://sensor.community/en/>
